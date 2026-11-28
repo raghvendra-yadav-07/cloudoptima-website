@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page Not Found | CloudOptmia</title>
+<meta name="description" content="The page you're looking for doesn't exist. Head back to CloudOptmia to explore FinOps, Cloud Security and Customized MCP services.">
+<meta name="theme-color" content="#0b1d30">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://cloudoptmia.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%230b1d30'/%3E%3Cpath d='M11 25.5h17a5.5 5.5 0 0 0 0-11 8.5 8.5 0 0 0-16 2.2A4.5 4.5 0 0 0 11 25.5Z' stroke='%23c6a66b' stroke-width='1.8' fill='none' stroke-linejoin='round'/%3E%3Cpath d='M20 19v6m-2.5-2.5L20 25l2.5-2.5' stroke='%23c6a66b' stroke-width='1.8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --navy:#0b1d30;--navy2:#183b56;--gold:#c6a66b;--gold-light:#d6b981;
+  --ivory:#f5f2ea;--ivory2:#fbf9f3;--teal:#638a91;--ink:#172a3d;
+  --muted:#657386;--line:#e2e5e8;--white:#fff;
+  --serif:'DM Serif Display',Georgia,serif;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--ivory);
+  color:var(--ink);
+  font-family:var(--sans);
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+  display:flex;
+  flex-direction:column;
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 80% 20%,rgba(99,138,145,.14),transparent 45%),
+    radial-gradient(ellipse at 15% 85%,rgba(198,166,107,.12),transparent 50%),
+    var(--ivory);
+}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+img,svg{max-width:100%;height:auto;display:block}
+
+/* ---------- Nav ---------- */
+.nav{background:rgba(11,29,48,.94);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav-inner{width:min(1180px,calc(100% - 44px));margin:auto;height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:800;letter-spacing:.14em;font-size:14px;transition:transform .3s}
+.brand svg{width:38px;height:38px;flex:none;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.brand:hover svg{transform:rotate(-8deg) scale(1.08)}
+.nav-home{font-size:13px;color:#d9e1e8;font-weight:500;transition:color .25s}
+.nav-home:hover{color:var(--gold)}
+
+/* ---------- Main ---------- */
+.main{flex:1;display:flex;align-items:center;justify-content:center;padding:60px 22px;position:relative}
+.wrap{width:min(760px,100%);text-align:center;position:relative;z-index:1}
+
+.badge{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:8px 16px;
+  background:rgba(198,166,107,.12);
+  border:1px solid rgba(198,166,107,.4);
+  font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;
+  margin-bottom:26px;
+}
+.badge::before{
+  content:"";width:6px;height:6px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 10px var(--gold);
+  animation:pulse 2s ease-in-out infinite;
+}
+@keyframes pulse{50%{box-shadow:0 0 20px var(--gold);transform:scale(1.3)}}
+
+.code{
+  font-family:var(--serif);
+  font-size:clamp(120px,22vw,240px);
+  line-height:.85;
+  margin:0;
+  font-weight:400;
+  letter-spacing:-.05em;
+  color:var(--navy);
+  position:relative;
+  display:inline-block;
+  font-variant-numeric:tabular-nums;
+}
+.code .zero{
+  background:linear-gradient(90deg,#c6a66b 0%,#f0d9a4 35%,#e0c78a 50%,#f0d9a4 65%,#c6a66b 100%);
+  background-size:250% 100%;
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+  animation:shimmer 6s ease-in-out infinite;
+}
+@keyframes shimmer{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+
+h1{
+  font-family:var(--serif);
+  font-size:clamp(28px,4.2vw,44px);
+  line-height:1.15;
+  margin:22px 0 16px;
+  font-weight:400;
+  letter-spacing:-.015em;
+  color:var(--navy);
+}
+p.lead{
+  color:var(--muted);
+  font-size:16px;
+  max-width:520px;
+  margin:0 auto 36px;
+  line-height:1.7;
+}
+p.lead strong{color:var(--ink);font-weight:600}
+
+.actions{
+  display:flex;gap:13px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:13px 24px;
+  background:var(--gold);color:var(--navy);
+  font-size:13px;font-weight:700;letter-spacing:.02em;
+  border:1px solid var(--gold);
+  cursor:pointer;
+  transition:all .3s cubic-bezier(.2,.8,.2,1);
+  position:relative;overflow:hidden;
+}
+.btn::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);
+  transform:translateX(-120%);transition:transform .7s cubic-bezier(.2,.8,.2,1);
+}
+.btn:hover::before{transform:translateX(120%)}
+.btn:hover{transform:translateY(-2px);background:var(--gold-light);box-shadow:0 10px 25px rgba(198,166,107,.35)}
+.btn-outline{background:transparent;color:var(--navy);border-color:rgba(11,29,48,.25)}
+.btn-outline:hover{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 10px 25px rgba(11,29,48,.25)}
+
+.links{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:12px;
+  max-width:560px;
+  margin:0 auto;
+  padding-top:30px;
+  border-top:1px solid var(--line);
+}
+.link{
+  padding:16px 20px;
+  background:#fff;
+  border:1px solid var(--line);
+  font-size:13.5px;font-weight:500;
+  display:flex;align-items:center;gap:10px;
+  text-align:left;
+  transition:all .3s cubic-bezier(.2,.8,.2,1);
+}
+.link:hover{
+  border-color:var(--gold);
+  transform:translateY(-3px);
+  box-shadow:0 10px 20px rgba(11,29,48,.06);
+}
+.link svg{width:16px;height:16px;color:var(--teal);flex:none;transition:all .3s}
+.link:hover svg{color:var(--gold);transform:scale(1.15)}
+.link span{color:var(--muted);font-weight:400;font-size:12px;display:block;margin-top:2px}
+.link strong{color:var(--navy);font-weight:600;display:block;font-size:13.5px}
+
+/* ---------- Decorative orbit ---------- */
+.deco{
+  position:absolute;
+  border-radius:50%;
+  border:1px solid rgba(198,166,107,.15);
+  pointer-events:none;
+}
+.deco.d1{width:520px;height:520px;top:50%;left:50%;transform:translate(-50%,-50%);animation:spin 60s linear infinite}
+.deco.d2{width:360px;height:360px;top:50%;left:50%;transform:translate(-50%,-50%);border-color:rgba(99,138,145,.16);animation:spin 40s linear infinite reverse}
+.deco.d3{width:700px;height:700px;top:50%;left:50%;transform:translate(-50%,-50%);border-color:rgba(198,166,107,.06)}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+
+.dot{
+  position:absolute;
+  width:8px;height:8px;border-radius:50%;
+  background:var(--gold);
+  box-shadow:0 0 14px var(--gold);
+}
+.d1 .dot{top:14px;left:50%}
+.d2 .dot{bottom:18px;left:30%}
+
+/* ---------- Footer ---------- */
+.footer{
+  background:#071625;color:#8294a5;
+  padding:22px 0;
+  text-align:center;
+  font-size:11.5px;
+  letter-spacing:.04em;
+  border-top:1px solid rgba(255,255,255,.06);
+}
+.footer .container{width:min(1180px,calc(100% - 44px));margin:auto;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.footer a{color:var(--gold);transition:opacity .2s}
+.footer a:hover{opacity:.8}
+
+/* ---------- Responsive ---------- */
+@media(max-width:650px){
+  .nav-inner{height:68px;width:calc(100% - 32px)}
+  .nav-home{display:none}
+  .main{padding:40px 16px}
+  .actions{flex-direction:column;align-items:stretch}
+  .btn{width:100%}
+  .links{grid-template-columns:1fr}
+  .footer .container{flex-direction:column;text-align:center}
+  .deco.d1{width:360px;height:360px}
+  .deco.d2{width:260px;height:260px}
+  .deco.d3{width:480px;height:480px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="/" aria-label="CloudOptmia home">
+      <svg viewBox="0 0 40 40" role="img" aria-hidden="true">
+        <circle cx="20" cy="20" r="18" stroke="#c6a66b" stroke-width="1.3" fill="none" opacity="0.45"/>
+        <path d="M11 25.5h17a5.5 5.5 0 0 0 0-11 8.5 8.5 0 0 0-16 2.2A4.5 4.5 0 0 0 11 25.5Z" stroke="#c6a66b" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+        <path d="M20 19v6m-2.5-2.5L20 25l2.5-2.5" stroke="#c6a66b" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      CLOUDOPTMIA
+    </a>
+    <a class="nav-home" href="/">← Back to home</a>
+  </div>
+</header>
+
+<main class="main">
+  <div class="deco d1"><span class="dot"></span></div>
+  <div class="deco d2"><span class="dot"></span></div>
+  <div class="deco d3"></div>
+
+  <div class="wrap">
+    <div class="badge">Error 404</div>
+
+    <h2 class="code">4<span class="zero">0</span>4</h2>
+
+    <h1>This page doesn't exist.</h1>
+    <p class="lead">
+      The link may be broken, or the page may have been moved.
+      <strong>Don't worry — your cloud bill is safe.</strong>
+    </p>
+
+    <div class="actions">
+      <a class="btn" href="/">← Back to home</a>
+      <a class="btn btn-outline" href="/#contact">Report a broken link</a>
+    </div>
+
+    <div class="links">
+      <a class="link" href="/#services">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 15l4-4 3 3 4-5"/></svg>
+        <div><strong>Services</strong><span>What we do</span></div>
+      </a>
+      <a class="link" href="/#calculator">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h2M8 15h2M14 11h2M14 15h2"/></svg>
+        <div><strong>Calculator</strong><span>Estimate savings</span></div>
+      </a>
+      <a class="link" href="/#faq">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>
+        <div><strong>FAQ</strong><span>Common questions</span></div>
+      </a>
+      <a class="link" href="/#contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <div><strong>Contact</strong><span>Get in touch</span></div>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <span>© <span id="year">2025</span> CloudOptmia. All rights reserved.</span>
+    <span>Make Every Cloud Investment Count · <a href="mailto:cloudoptmia@gmail.com">cloudoptmia@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
